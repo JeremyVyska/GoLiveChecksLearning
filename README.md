@@ -69,23 +69,26 @@ at go-live is as important as the code itself.
 
 ---
 
-## Rough Chapter Outline
+## Chapter Map
 
-The following is a starting outline. Each chapter will be written up in detail as a
-separate document in this `docs/` folder.
+Each chapter has a folder in `docs/`. Start with the `00-intro.md` in each folder.
 
-| Chapter | Area | Theme |
-|---------|------|-------|
-| 1 | Framework | How it works — read every file in Core/ and Checks/ |
-| 2 | G/L Accounts | Simple count/boundary check (no rollback) |
-| 3 | Customers | Count check with parameters; learn Decimal slots |
-| 4 | Items | Transactional check (rollback path); learn RequiresRollback |
-| 5 | Vendors | New area; introduce a new GLC Check Area enum value |
-| 6 | Inventory | Location + bin configuration; filter strategies |
-| 7 | Sales Setup | Posting group validation; Code slot usage |
-| 8 | Purchase Setup | Mirror of Ch. 7 |
-| 9 | Finance | Date-based checks; Date slot usage |
-| 10 | (Open) | Proposed by the junior; their choice of area |
+| Ch | Folder | Business Focus | New Technical Skill |
+|----|--------|----------------|---------------------|
+| 1 | `ch01-orientation` | Repo setup, how chapters work | — |
+| 2 | `ch02-framework-tour` | Complete framework walkthrough + comprehension check | Read all core files; trace the rollback flow |
+| 3 | `ch03-gl-posting-setups` | Gen. Posting Setup matrix, VAT setup | Cross-table validation; Code slots |
+| 4 | `ch04-bank-and-payment-terms` | Bank accounts, Payment Terms assignment | Boolean slots; new Check Area enum value |
+| 5 | `ch05-journals-and-opening-balances` | G/L journals can post; opening balances exist | First self-written transactional check; Date slots |
+| 6 | `ch06-vendors` | Vendor counts, posting group completeness | Applying patterns independently; Purchasing area |
+| 7 | `ch07-sales-transactions` | Post sales invoice + shipment per customer | Document-level transactional check |
+| 8 | `ch08-sales-returns-and-receipts` | Returns, credit memos, cash receipts | Date slots; multiple transactional steps |
+| 9 | `ch09-purchase-transactions` | Post purchase invoice + receipt per vendor | Mirror of Ch07; purchase posting differences |
+| 10 | `ch10-purchase-returns-and-payments` | Purchase returns, credits, payment journal | Mirror of Ch08; applies-to pattern |
+| 11 | `ch11-inventory-setup` | Location types, bin config, Inventory Posting Setup | `IGLCRecordFilter` in practice; location classification |
+| 12 | `ch12-inventory-basic-and-bin` | Item journal posting for basic and bin-mandatory locations | Runtime location branching; default bin lookup |
+| 13 | `ch13-inventory-wms` | Warehouse journal, zones, directed put-away/pick | Most complex transactional pattern in the repo |
+| 14 | `ch14-open-assignment` | Junior-proposed area | Full independence; own scenario write-up |
 
 ---
 
