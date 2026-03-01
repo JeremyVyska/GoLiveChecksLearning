@@ -63,7 +63,7 @@ implementing codeunit. Calling:
 
 ```al
 Check := GLCTestStep."Check Type";
-Check.Run(Params);
+Check.RunWithWrite(Params);
 ```
 
 dispatches polymorphically — no `if/case` on the check type anywhere in the runner.
@@ -96,7 +96,7 @@ CheckRunner.RunStep()
       → Codeunit.Run("GLC Transactional Runner")  [Subtype = TestRunner]
         → Codeunit.Run("GLC Transactional Test Stub")  [Subtype = Test, [Test] fn]
           → reads GLC Parameter Provider
-          → calls Check.Run(Params)
+          → calls Check.RunWithWrite(Params)
           → results accumulate in GLC Result Handler (SingleInstance)
           → transaction rolls back here
         → OnAfterTestRun fires (post-rollback)
