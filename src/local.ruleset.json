@@ -1,0 +1,11 @@
+{
+    "name": "GLC Checks Ruleset",
+    "description": "This is partly just to have there be an example ruleset in the repo",
+    "rules": [
+        {
+            "id": "AA0215",
+            "action": "None",
+            "justification": "While the object names need the prefix, the file names are more readable without it."
+        }
+    ]
+}

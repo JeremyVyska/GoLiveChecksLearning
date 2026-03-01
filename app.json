@@ -1,0 +1,32 @@
+{
+  "id": "053c49c0-5e78-4b2c-90e6-63b2fce2fe93",
+  "name": "GoLive Checks",
+  "publisher": "JV Community Learning",
+  "version": "1.0.0.0",
+  "brief": "Extensible go-live readiness framework for Business Central implementations.",
+  "description": "An interface-driven framework for validating Business Central implementation data and configuration before go-live. Designed as a teaching and consulting tool — fork it, implement your checklist modules, and run it against your customer's sandbox.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "22.0.0.0",
+  "idRanges": [
+    {
+      "from": 76000,
+      "to": 76999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "11.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}

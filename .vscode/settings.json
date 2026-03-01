@@ -1,0 +1,10 @@
+{
+  "al.enableCodeAnalysis": true,
+  "al.codeAnalyzers": [
+    "${CodeCop}",
+    "${PerTenantExtensionCop}"
+  ],
+  "al.ruleSetPath": "./src/local.ruleset.json",
+  "CRS.ObjectNamePrefix": "GLC",
+  "CRS.RemovePrefixFromFilename": true
+}
