@@ -112,11 +112,11 @@ ResultHandler.CacheError('...');    // failure
 For transactional checks (anything that posts), set `RequiresRollback() = true` and
 implement `RunRollback()` as a one-liner:
 ```al
-procedure RunRollback(var Params: Record "GLC Check Parameters"): Boolean
+procedure RunRollback(var GLCCheckParameters: Record "GLC Check Parameters"): Boolean
 var
-    U: Codeunit "GLC Utilities";
+    GLCUtilities: Codeunit "GLC Utilities";
 begin
-    U.RunInIsolation("GLC Check Type"::YourCheckType, Params);
+    GLCUtilities.RunInIsolation("GLC Check Type"::YourCheckType, GLCCheckParameters);
 end;
 ```
 
